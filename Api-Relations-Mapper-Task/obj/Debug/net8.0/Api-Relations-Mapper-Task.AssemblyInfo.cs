@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Api-Relations-Mapper-Task")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8cec8a23f9fcbf7864c5574e9075377868837ca2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Api-Relations-Mapper-Task")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Api-Relations-Mapper-Task")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

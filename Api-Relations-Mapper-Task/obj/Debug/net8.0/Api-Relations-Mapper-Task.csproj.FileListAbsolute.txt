@@ -137,3 +137,6 @@ C:\Users\user\Desktop\PB104\API\Api-Relations-Mapper-Task\Api-Relations-Mapper-T
 C:\Users\user\Desktop\PB104\API\Api-Relations-Mapper-Task\Api-Relations-Mapper-Task\bin\Debug\net8.0\FluentValidation.dll
 C:\Users\user\Desktop\PB104\API\Api-Relations-Mapper-Task\Api-Relations-Mapper-Task\bin\Debug\net8.0\FluentValidation.AspNetCore.dll
 C:\Users\user\Desktop\PB104\API\Api-Relations-Mapper-Task\Api-Relations-Mapper-Task\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\user\Desktop\PB104\API\Api-Relations-Mapper-Task\Api-Relations-Mapper-Task\obj\Debug\net8.0\Api-Relations-Mapper-Task.sourcelink.json
+C:\Users\user\Desktop\PB104\API\Api-Relations-Mapper-Task\Api-Relations-Mapper-Task\bin\Debug\net8.0\AutoMapper.dll
+C:\Users\user\Desktop\PB104\API\Api-Relations-Mapper-Task\Api-Relations-Mapper-Task\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll

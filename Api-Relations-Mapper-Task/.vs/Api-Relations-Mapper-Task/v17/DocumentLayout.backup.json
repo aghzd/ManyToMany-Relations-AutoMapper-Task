@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-relations-mapper-task\\api-relations-mapper-task\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-relations-mapper-task\\api-relations-mapper-task\\dtos\\category\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|solutionrelative:dtos\\category\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-relations-mapper-task\\api-relations-mapper-task\\helpers\\mappings\\mapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|solutionrelative:helpers\\mappings\\mapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-relations-mapper-task\\api-relations-mapper-task\\dtos\\category\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|solutionrelative:dtos\\category\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-relations-mapper-task\\api-relations-mapper-task\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|solutionrelative:services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|c:\\users\\user\\desktop\\pb104\\api\\api-relations-mapper-task\\api-relations-mapper-task\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{85B9FC5C-03ED-4D91-B5A0-DE5AB353139A}|Api-Relations-Mapper-Task.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 323,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,54 +38,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "CategoryDto.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\DTOs\\Category\\CategoryDto.cs",
               "RelativeDocumentMoniker": "DTOs\\Category\\CategoryDto.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\DTOs\\Category\\CategoryDto.cs",
               "RelativeToolTip": "DTOs\\Category\\CategoryDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T08:34:03.495Z",
+              "WhenOpened": "2025-10-21T19:20:27.239Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "CategoryCreateDto.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\DTOs\\Category\\CategoryCreateDto.cs",
               "RelativeDocumentMoniker": "DTOs\\Category\\CategoryCreateDto.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\DTOs\\Category\\CategoryCreateDto.cs",
               "RelativeToolTip": "DTOs\\Category\\CategoryCreateDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T08:33:51.972Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "CategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\Services\\CategoryService.cs",
-              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\Services\\CategoryService.cs",
-              "RelativeToolTip": "Services\\CategoryService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T08:33:10.281Z",
+              "WhenOpened": "2025-10-21T19:20:23.724Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ICategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\Services\\Interfaces\\ICategoryService.cs",
-              "RelativeDocumentMoniker": "Services\\Interfaces\\ICategoryService.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\Services\\Interfaces\\ICategoryService.cs",
-              "RelativeToolTip": "Services\\Interfaces\\ICategoryService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Title": "MapperProfile.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\Helpers\\Mappings\\MapperProfile.cs",
+              "RelativeDocumentMoniker": "Helpers\\Mappings\\MapperProfile.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\Helpers\\Mappings\\MapperProfile.cs",
+              "RelativeToolTip": "Helpers\\Mappings\\MapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T08:33:00.416Z",
+              "WhenOpened": "2025-10-21T19:19:33.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\PB104\\API\\Api-Relations-Mapper-Task\\Api-Relations-Mapper-Task\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Services\\CategoryService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAC8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:33:10.281Z",
               "EditorCaption": ""
             }
           ]
